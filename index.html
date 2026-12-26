@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Rei do Box | Vidraçaria em Bauru</title>
+<meta name="description" content="Box de banheiro, porta de vidro e guarda-corpo em Bauru. Peça seu orçamento no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--bor:#5e1620;--bor2:#3d0d15;--ouro:#e0ad2c;--graf:#16161a;--papel:#f4f1ea;--tx:#1d1a1a}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Barlow,sans-serif;color:var(--tx);background:var(--papel);font-size:18px;line-height:1.5;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Alfa Slab One',serif;font-weight:400;line-height:1.08}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;background:var(--ouro);color:#1b1305;font-weight:700;font-size:18px;text-decoration:none;border-radius:4px;border:0;cursor:pointer}
+.btn.l{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+.tag{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+/* topo */
+.top{background:var(--bor2);color:#fff;display:grid;grid-template-columns:minmax(0,1fr)}
+.top .pic{aspect-ratio:4/4.4;overflow:hidden;background:#222}.top .pic img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:34px 20px 48px}
+.top .tag{color:var(--ouro)}
+.top h1{font-size:clamp(38px,11vw,64px);margin:14px 0 18px}
+.top p{color:#eadfd9;max-width:34em;margin-bottom:26px}
+.top .bs{display:flex;gap:12px;flex-wrap:wrap}
+.nota{margin-top:26px;display:flex;align-items:center;gap:12px;font-weight:600}
+.nota b{font-family:'Alfa Slab One';font-size:34px;color:var(--ouro);font-weight:400}
+.st{color:var(--ouro);letter-spacing:2px}
+/* faixa */
+.faixa{background:var(--ouro);color:#1b1305;padding:22px 0}
+.faixa .w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:.06em}
+.faixa span{border-left:3px solid var(--bor);padding-left:10px}
+section{padding:68px 0}
+.sec h2{font-size:clamp(30px,8vw,48px);margin:10px 0 14px;color:var(--bor)}
+.sec .tag{color:#8a6a12}
+.sec .lead{max-width:36em;color:#4a4343;margin-bottom:34px}
+/* serviços */
+.sv{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-bottom:52px}
+.sv .pic{aspect-ratio:4/4.6;overflow:hidden;background:#ddd;border-radius:4px}.sv .pic img{width:100%;height:100%;object-fit:cover}
+.sv .n{font-family:'Alfa Slab One';font-size:64px;color:var(--ouro);line-height:1;-webkit-text-stroke:0}
+.sv h3{font-size:30px;color:var(--bor);margin:6px 0 10px}
+.sv p{max-width:30em;margin-bottom:18px}
+.sv a.p{color:var(--bor);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+/* galeria */
+.gal{background:var(--graf);color:#fff}
+.gal h2{color:#fff}.gal .tag{color:var(--ouro)}.gal .lead{color:#cfc9c9}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gg .pic{aspect-ratio:3/4;overflow:hidden;background:#333}.gg .pic img{width:100%;height:100%;object-fit:cover}
+.gg .pic.g{grid-column:1/-1;aspect-ratio:16/10}
+/* passos */
+.ps{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.ps li{list-style:none;background:#fff;border-top:6px solid var(--bor);padding:26px 22px 28px}
+.ps .n{font-family:'Alfa Slab One';font-size:56px;color:var(--ouro);line-height:1}
+.ps h3{font-size:24px;color:var(--bor);margin:8px 0}
+/* avaliações */
+.av{background:var(--bor);color:#fff}
+.av h2{color:#fff}.av .tag{color:var(--ouro)}
+.avg{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:30px}
+.avg figure{background:var(--bor2);padding:26px 22px;border-left:5px solid var(--ouro)}
+.avg blockquote{font-size:19px;margin:10px 0 14px}
+.avg figcaption{color:#dcc7c0;font-size:15px;font-weight:600}
+.big{font-family:'Alfa Slab One';font-size:84px;color:var(--ouro);line-height:1}
+/* pedido */
+.ped form{background:#fff;padding:26px 20px;border:2px solid var(--graf);border-radius:4px;max-width:720px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+.ped legend{font-weight:700;margin-bottom:10px;font-size:20px}
+.ped label{display:block}
+.ped fieldset label{border:2px solid #cfc8bd;padding:14px 16px;border-radius:4px;cursor:pointer;font-weight:600}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--bor);border-color:var(--bor);color:#fff}
+.ped label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:2px}
+.ped input[type=checkbox]{margin-right:10px;accent-color:var(--ouro)}
+.ped input[type=text]{width:100%;min-height:52px;border:2px solid #cfc8bd;padding:0 14px;font:inherit;border-radius:4px;margin:8px 0 16px}
+.ped [data-msg]{background:var(--papel);padding:14px;border-radius:4px;margin-bottom:18px;font-size:16px}
+/* dúvidas */
+.du{background:#e9e3d6}
+details{border-bottom:2px solid #c9c0ad;padding:18px 0}
+summary{font-weight:700;font-size:20px;cursor:pointer;color:var(--bor)}
+details p{margin-top:10px;max-width:38em}
+/* horário */
+.hr{background:var(--graf);color:#fff}
+.hr h2{color:#fff}.hr .tag{color:var(--ouro)}
+.hrg{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.hrg .pic{aspect-ratio:4/3;overflow:hidden}.hrg .pic img{width:100%;height:100%;object-fit:cover}
+.hrg table{border-collapse:collapse;width:100%;max-width:420px;margin:14px 0 22px}
+.hrg td{padding:10px 0;border-bottom:1px solid #3a3a40}.hrg td+td{text-align:right;color:var(--ouro);font-weight:600}
+footer{background:#0c0c0e;color:#9b9696;padding:28px 0 100px;font-size:15px}
+.fx{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fx.on{transform:none}.fx .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media(min-width:860px){
+ body{font-size:19px}
+ .top{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(100vh,820px)}
+ .top .tx{grid-column:1;grid-row:1;padding:70px 56px 70px max(20px,calc((100vw - 1180px)/2));align-self:center}
+ .top .pic{grid-column:2;grid-row:1;aspect-ratio:auto;height:100%}
+ .faixa .w{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .sv{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+ .sv:nth-child(even) .pic{order:2}
+ .gg{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .ps{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .avg{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hrg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+ .fx{display:none}
+}
+</style></head><body>
+
+<header class="top">
+ <div class="pic"><img data-abre="0" src="img/box.jpg" alt="Box de vidro com perfil preto instalado em banheiro" width="1200" height="1600" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="tag" data-abre="0">Vidraçaria em Bauru</p>
+  <h1 data-abre="1">Box, porta e guarda-corpo de vidro</h1>
+  <p data-abre="2">Rei do Box faz box de banheiro, porta de vidro e guarda-corpo em Bauru. Mande uma mensagem no WhatsApp e peça seu orçamento.</p>
+  <div class="bs" data-abre="3" data-cta-topo>
+   <a class="btn" data-btn href="https://wa.me/5514996180220?text=Oi%2C%20Rei%20do%20Box!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+   <a class="btn l" data-btn href="#servicos">Ver serviços</a>
+  </div>
+  <p class="nota" data-abre="4"><b>4,9</b><span><span class="st">★★★★★</span><br>418 avaliações no Google</span></p>
+ </div>
+</header>
+
+<div class="faixa"><div class="w"><span>Box de banheiro</span><span>Porta de vidro</span><span>Guarda-corpo</span><span>Orçamento pelo WhatsApp</span></div></div>
+
+<section class="sec" id="servicos"><div class="w">
+ <p class="tag">O que a gente faz</p>
+ <h2>Vidro instalado na medida do seu espaço</h2>
+ <p class="lead">Quatro serviços que aparecem nas obras da casa. Fale com a equipe, conte o que você precisa e peça o orçamento.</p>
+
+ <article class="sv"><div class="bl" data-entra="foto"><div class="pic"><img src="img/box-baixo.jpg" alt="Box de vidro com perfil preto em banheiro" loading="lazy"></div></div>
+  <div><span class="n">01</span><h3>Box de banheiro</h3><p>Box de vidro com perfil preto, fechando o banho sem tirar a luz do banheiro.</p><a class="p" href="#pedido">Pedir orçamento de box</a></div></article>
+
+ <article class="sv"><div class="bl" data-entra="foto"><div class="pic"><img src="img/porta-topo.jpg" alt="Porta de vidro de correr com trilho preto" loading="lazy"></div></div>
+  <div><span class="n">02</span><h3>Porta de vidro</h3><p>Porta de correr em vidro com trilho preto, que separa os ambientes e deixa a luz passar.</p><a class="p" href="#pedido">Pedir orçamento de porta</a></div></article>
+
+ <article class="sv"><div class="bl" data-entra="foto"><div class="pic"><img src="img/guarda.jpg" alt="Guarda-corpo de vidro com corrimão preto em escada" loading="lazy"></div></div>
+  <div><span class="n">03</span><h3>Guarda-corpo</h3><p>Guarda-corpo de vidro com estrutura preta para escadas e desníveis.</p><a class="p" href="#pedido">Pedir orçamento de guarda-corpo</a></div></article>
+
+ <article class="sv"><div class="bl" data-entra="foto"><div class="pic"><img src="img/instal.jpg" alt="Instalador da Rei Box montando uma peça de vidro" loading="lazy"></div></div>
+  <div><span class="n">04</span><h3>Instalação de vidro</h3><p>A própria equipe monta a peça no local. Como disse uma cliente: do WhatsApp até a montagem final do box.</p><a class="p" href="#pedido">Pedir orçamento de instalação</a></div></article>
+</div></section>
+
+<section class="gal"><div class="w">
+ <p class="tag">Trabalhos feitos</p>
+ <h2>Obras da Rei do Box</h2>
+ <p class="lead">Fotos de serviços entregues.</p>
+ <div class="gg">
+  <div class="pic g"><img src="img/box-banner.jpg" alt="Box de vidro e iluminação de LED no teto" loading="lazy"></div>
+  <div class="pic"><img src="img/porta-baixo.jpg" alt="Porta de vidro de correr aberta" loading="lazy"></div>
+  <div class="pic"><img src="img/guarda-mao.jpg" alt="Corrimão preto do guarda-corpo de vidro" loading="lazy"></div>
+  <div class="pic"><img src="img/vidro.jpg" alt="Peça de vidro sendo preparada para instalação" loading="lazy"></div>
+  <div class="pic"><img src="img/guarda-esc.jpg" alt="Escada com guarda-corpo de vidro" loading="lazy"></div>
+  <div class="pic"><img src="img/box-led.jpg" alt="Box de vidro de canto" loading="lazy"></div>
+  <div class="pic"><img src="img/instal-topo.jpg" alt="Montagem de vidro na parede" loading="lazy"></div>
+ </div>
+</div></section>
+
+<section class="sec"><div class="w">
+ <p class="tag">Como funciona</p>
+ <h2>Três passos simples</h2>
+ <ol class="ps" style="padding:0;margin-top:30px">
+  <li><span class="n">1</span><h3>Mande uma mensagem</h3><p>Chame no WhatsApp, diga o que precisa e, se puder, mande uma foto do local.</p></li>
+  <li><span class="n">2</span><h3>Receba o orçamento</h3><p>A equipe responde com o orçamento do serviço pelo próprio WhatsApp.</p></li>
+  <li><span class="n">3</span><h3>Instalação</h3><p>Combinado o serviço, a equipe instala o vidro no local.</p></li>
+ </ol>
+</div></section>
+
+<section class="av"><div class="w">
+ <p class="tag">Avaliações no Google</p>
+ <h2>Quem já contratou, recomenda</h2>
+ <p class="big">4,9</p><p><span class="st">★★★★★</span> · 418 avaliações</p>
+ <div class="avg">
+  <figure><span class="st">★★★★★</span><blockquote>“Atendimento impecável. Desde o WhatsApp até a montagem final do box. Em um dia falei com a empresa e no dia seguinte o box estava montado. Recomendo muito”</blockquote><figcaption>Aline A. · no Google</figcaption></figure>
+  <figure><span class="st">★★★★★</span><blockquote>“Todo o contato foi via WhatsApp,  foi o orçamento mais barato, um prazo de entrega bom, instalação perfeita e material excelente. Recomendo.”</blockquote><figcaption>Luiz Carlos S. · no Google</figcaption></figure>
+  <figure><span class="st">★★★★★</span><blockquote>“Excelente, preço justo, rápida instalação, ótimo atendimento.”</blockquote><figcaption>Silvana F. · no Google</figcaption></figure>
+  <figure><span class="st">★★★★★</span><blockquote>“Atendimento muito rápido, entendeu minhas necessidades e fez um preço justo”</blockquote><figcaption>Beatriz A. · no Google</figcaption></figure>
+  <figure><span class="st">★★★★★</span><blockquote>“Nota 1000  super recomendo!!! com certeza irei fazer mais serviços com eles , gostei bastante do resultado.”</blockquote><figcaption>Daniel F. · no Google</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="sec ped" id="pedido"><div class="w">
+ <p class="tag">Orçamento</p>
+ <h2>Monte seu pedido de orçamento</h2>
+ <p class="lead">Marque o que você precisa. A mensagem é escrita para você e vai direto para o WhatsApp.</p>
+ <form data-pedido="5514996180220" data-oi="Oi, Rei do Box! Vim pelo site e quero" data-verbo="pedir" data-vazio="pedir um orçamento" data-fim="Pode me passar um orçamento?">
+  <fieldset><legend>O que você precisa?</legend>
+   <label><input type="checkbox" value="box de banheiro" checked>Box de banheiro</label>
+   <label><input type="checkbox" value="porta de vidro">Porta de vidro</label>
+   <label><input type="checkbox" value="guarda-corpo">Guarda-corpo</label>
+   <label><input type="checkbox" value="instalação de vidro">Instalação de vidro</label>
+  </fieldset>
+  <label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: bairro, medida aproximada, banheiro ou sacada">
+  <p data-msg aria-live="polite">Oi, Rei do Box! Vim pelo site e quero pedir um orçamento.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5514996180220" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="du"><div class="w sec">
+ <p class="tag">Dúvidas</p><h2>Perguntas que aparecem</h2>
+ <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (14) 99618-0220. Use o formulário acima ou chame direto, conte o que precisa e mande uma foto do local.</p></details>
+ <details><summary>Onde vocês ficam?</summary><p>R. Manoel Victorino Rello de Araújo, Quadra 5, Núcleo Habitacional Mary Dota, Bauru - SP.</p></details>
+ <details><summary>Qual o horário de funcionamento?</summary><p>De segunda a sexta, das 8h às 18h. Sábado e domingo fechado.</p></details>
+ <details><summary>Quanto custa?</summary><p>O valor depende do serviço e da medida. Peça o orçamento no WhatsApp.</p></details>
+ <details><summary>Quais serviços vocês fazem?</summary><p>Box de banheiro, porta de vidro, guarda-corpo e instalação de vidro. Para outro serviço, pergunte no WhatsApp.</p></details>
+</div></section>
+
+<section class="hr"><div class="w hrg">
+ <div class="bl" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Rei Box Vidraçaria" loading="lazy"></div></div>
+ <div><p class="tag">Horário e endereço</p><h2>Venha ou chame no WhatsApp</h2>
+  <table><tr><td>Segunda a sexta</td><td>8h às 18h</td></tr><tr><td>Sábado</td><td>Fechado</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+  <p>R. Manoel Victorino Rello de Araújo, Quadra 5<br>Núcleo Habitacional Mary Dota, Bauru - SP<br>(14) 99618-0220</p><br>
+  <a class="btn" data-btn href="https://wa.me/5514996180220?text=Oi%2C%20Rei%20do%20Box!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+</div></section>
+<footer><div class="w">Rei do Box · Vidraçaria em Bauru - SP</div></footer>
+<div class="fx" id="fx"><a class="btn" data-btn href="https://wa.me/5514996180220?text=Oi%2C%20Rei%20do%20Box!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
